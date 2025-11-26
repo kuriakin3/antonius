@@ -1,0 +1,248 @@
+/* Estilos CSS */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa;
+    color: #004d40;
+}
+
+header {
+    background-color: rgba(0, 77, 64, 0.9);
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    background-color: rgba(0, 77, 64, 0.8);
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ff6f61;
+}
+
+.hero {
+    background: url('../assets/hero.jpg') no-repeat center center/cover;
+    color: #ffffff;
+    padding: 150px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.hero h2 {
+    font-size: 2.5em;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin: 20px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.btn {
+    background-color: #ff6f61;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+    position: relative;
+    z-index: 1;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff4a3d;
+}
+
+.services {
+    background: url('../assets/services.jpg') no-repeat center center/cover;
+    color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.services::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.services h2, .gallery h2, .reservations h2, .contact h2, .captain h2 {
+    margin-bottom: 40px;
+    color: #ffffff;
+    position: relative;
+    z-index: 1;
+}
+
+.services p {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+}
+
+.gallery, .reservations, .contact, .captain {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.9);
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-images {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.gallery-images img, .gallery-images iframe {
+    width: 30%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.gallery-images iframe {
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+.gallery-images img:hover, .gallery-images iframe:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .gallery-images img, .gallery-images iframe {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #004d40;
+}
+
+form input, form select, form button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form button {
+    background-color: #ff6f61;
+    color: #ffffff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form button:hover {
+    background-color: #ff4a3d;
+}
+
+footer {
+    background-color: rgba(0, 77, 64, 0.9);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+.captain img {
+    width: 200px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.captain p {
+    font-size: 1.1em;
+    color: #004d40;
+}
+
+.captain .crew {
+    margin-top: 30px;
+}
+
+.captain .crew h3 {
+    color: #004d40;
+    margin-bottom: 20px;
+}
+
+.captain .crew p {
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ff6f61;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    display: none;
+    z-index: 1000;
+}
+
+.back-to-top:hover {
+    background-color: #ff4a3d;
+}
+.contact-link {
+    color: #004d40;
+}
+
+.map-container {
+    width: 100%;
+    height: 300px;
+    margin-top: 20px;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Excursiones en barco en Gibraltar con avistamiento de delfines, pesca y más. Vive una experiencia única con el Capitán Oscar y su equipo.">
+    <meta name="keywords" content="excursiones en barco, Gibraltar, avistamiento de delfines, pesca, Capitán Oscar">
+    <meta name="author" content="Excursiones en Barco - Antonius">
+    <title>Excursiones en Barco - Antonius</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Excursiones en Barco - Antonius</h1>
+    </header>
+
+    <nav>
+        <a href="#inicio" aria-label="Ir a Inicio">Inicio</a>
+        <a href="#servicios" aria-label="Ir a Servicios">Servicios</a>
+        <a href="#capitan" aria-label="Ir a Nuestro Equipo">Nuestro Equipo</a>
+        <a href="#reservas" aria-label="Ir a Reservas">Reservas</a>
+        <a href="#contacto" aria-label="Ir a Contacto">Contacto</a>
+        <a href="/" aria-label="Change to English">English</a>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <h2>Vive una experiencia inolvidable</h2>
+        <p>Disfruta de avistamiento de delfines, salidas de pesca y más en Gibraltar.</p>
+        <a href="#reservas" class="btn" aria-label="Reservar ahora">Reservar ahora</a>
+    </section>
+
+    <section id="servicios" class="services">
+        <h2>Nuestros Servicios</h2>
+        <p><strong>Avistamiento de Delfines y Calderones</strong></p>
+        <p>2 horas - 350€ | 4 horas - 550€ | 6 horas - 800€</p>
+        <p>Incluye bebidas frías y tapas.</p>
+        <p><strong>Salidas de Pesca</strong></p>
+        <p>Consulta nuestras tarifas personalizadas.</p>
+    </section>
+
+    <section id="capitan" class="captain">
+        <h2>Nuestro Equipo</h2>
+        <img src="../assets/captain.jpg" alt="Capitán Oscar">
+        <p><strong>Capitán Oscar</strong></p>
+        <p>Con más de 20 años de experiencia en el mar, el Capitán Oscar es el alma de nuestras excursiones. Su pasión por la navegación y la pesca es contagiosa, y siempre se asegura de que cada viaje sea una experiencia única.</p>
+
+        <div class="crew">
+            <h3>El equipo que hace posible la magia</h3>
+            <p><strong>Primer Oficial Alberto</strong>: Alberto y Oscar se conocieron hace muchos años y desde entonces han navegado y pescado juntos por todo el mundo. Su complicidad y experiencia hacen que cada excursión sea segura y divertida.</p>
+            <p><strong>Segundo Oficial Hamid</strong>: Hamid es un miembro valioso del equipo. Cuando está a bordo, su energía es invaluable, lo que lo convierte en un recurso indispensable para cualquier situación en el mar.</p>
+        </div>
+    </section>
+
+    <section id="galeria" class="gallery">
+        <h2>Galería</h2>
+        <div class="gallery-images">
+            <img src="../assets/boat1.jpg" alt="Barco en el mar" loading="lazy">
+            <img src="../assets/sunset.jpg" alt="Atardecer en el mar" loading="lazy">
+            <img src="../assets/dolphins.jpg" alt="Delfines saltando" loading="lazy">
+            <img src="../assets/fishing1.jpg" alt="Pesca deportiva" loading="lazy">
+            <img src="../assets/fishing2.jpg" alt="Pesca hamid" loading="lazy">
+
+            <!-- Videos de YouTube añadidos -->
+            <iframe src="https://www.youtube.com/embed/Xfl0VaeiR8I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+            <iframe src="https://www.youtube.com/embed/zlWskHSMq9E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="reservas" class="reservations">
+        <h2>Reservas</h2>
+        <form id="reservation-form">
+            <label for="name">Nombre:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="date">Fecha:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Hora:</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="service">Servicio:</label>
+            <select id="service" name="service" required>
+                <option value="2h">2 horas - 350€</option>
+                <option value="4h">4 horas - 550€</option>
+                <option value="6h">6 horas - 800€</option>
+            </select>
+
+            <button type="submit" class="btn">Reservar</button>
+        </form>
+        <p>La reserva está sujeta a las condiciones climáticas. El pago se realiza el día de la excursión.</p>
+    </section>
+
+    <section id="contacto" class="contact">
+        <h2>Contacto</h2>
+        <p>Teléfono: <a href="tel:+34640026486" class="contact-link">+34 640 026 486</a></p>
+        <p>Email: info@excursionesgibraltar.com</p>
+        <p>Barco: Antonius</p>
+        <p>Ubicación: Puerto de Gibraltar</p>
+        <div class="map-container">
+            <iframe
+                title="Ubicación en Google Maps del Puerto de Gibraltar"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25670.123456789012!2d-5.3556789!3d36.1401234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDA4JzIxLjgiTiA1wrAyMScxMi4xIlc!5e0!3m2!1ses!2ses!4v1621234567890!5m2!1ses!2ses"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Excursiones en Barco - Antonius</p>
+    </footer>
+
+    <a href="#inicio" class="back-to-top" id="back-to-top" aria-label="Volver arriba">↑</a>
+
+    <script src="../js/scripts.js"></script>
+</body>
+</html>

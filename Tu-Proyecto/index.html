@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boat excursions in Gibraltar with dolphin watching, fishing, and more. Live a unique experience with Captain Oscar and his team.">
+    <meta name="keywords" content="boat excursions, Gibraltar, dolphin watching, fishing, Captain Oscar">
+    <meta name="author" content="Boat Excursions - Antonius">
+    <title>Boat Excursions - Antonius</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Boat Excursions - Antonius</h1>
+    </header>
+
+    <nav>
+        <a href="#home" aria-label="Go to Home">Home</a>
+        <a href="#services" aria-label="Go to Services">Services</a>
+        <a href="#captain" aria-label="Go to Our Team">Our Team</a>
+        <a href="#reservations" aria-label="Go to Reservations">Reservations</a>
+        <a href="#contact" aria-label="Go to Contact">Contact</a>
+        <a href="/es/" aria-label="Cambiar a español">Español</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Live an unforgettable experience</h2>
+        <p>Enjoy dolphin watching, fishing trips, and more in Gibraltar.</p>
+        <a href="#reservations" class="btn" aria-label="Book now">Book now</a>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <p><strong>Dolphin and Whale Watching</strong></p>
+        <p>2 hours - 350€ | 4 hours - 550€ | 6 hours - 800€</p>
+        <p>Includes cold drinks and snacks.</p>
+        <p><strong>Fishing Trips</strong></p>
+        <p>Contact us for personalized rates.</p>
+    </section>
+
+    <section id="captain" class="captain">
+        <h2>Our Team</h2>
+        <img src="assets/captain.jpg" alt="Captain Oscar">
+        <p><strong>Captain Oscar</strong></p>
+        <p>With over 20 years of experience at sea, Captain Oscar is the heart of our excursions. His passion for sailing and fishing is contagious, and he always ensures that every trip is a unique experience.</p>
+
+        <div class="crew">
+            <h3>The team that makes the magic happen</h3>
+            <p><strong>First Officer Alberto</strong>: Alberto and Oscar met many years ago and have been sailing and fishing together around the world ever since. Their camaraderie and experience make every excursion safe and fun.</p>
+            <p><strong>Second Officer Hamid</strong>: Hamid is a valuable member of the team. When he's on board, his energy is invaluable, making him an indispensable resource for any situation at sea.</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-images">
+            <img src="assets/boat1.jpg" alt="Boat at sea" loading="lazy">
+            <img src="assets/sunset.jpg" alt="Sunset at sea" loading="lazy">
+            <img src="assets/dolphins.jpg" alt="Dolphins jumping" loading="lazy">
+            <img src="assets/fishing1.jpg" alt="Sport fishing" loading="lazy">
+            <img src="assets/fishing2.jpg" alt="Fishing with Hamid" loading="lazy">
+
+            <!-- YouTube videos added -->
+            <iframe src="https://www.youtube.com/embed/Xfl0VaeiR8I" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+            <iframe src="https://www.youtube.com/embed/zlWskHSMq9E" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <section id="reservations" class="reservations">
+        <h2>Reservations</h2>
+        <form id="reservation-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="date">Date:</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Time:</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="service">Service:</label>
+            <select id="service" name="service" required>
+                <option value="2h">2 hours - 350€</option>
+                <option value="4h">4 hours - 550€</option>
+                <option value="6h">6 hours - 800€</option>
+            </select>
+
+            <button type="submit" class="btn">Book</button>
+        </form>
+        <p>The reservation is subject to weather conditions. Payment is made on the day of the excursion.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Phone: <a href="tel:+34640026486" class="contact-link">+34 640 026 486</a></p>
+        <p>Email: info@gibraltarboatexcursions.com</p>
+        <p>Boat: Antonius</p>
+        <p>Location: Gibraltar Port</p>
+        <div class="map-container">
+            <iframe
+                title="Google Maps location of Gibraltar Port"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25670.123456789012!2d-5.3556789!3d36.1401234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDA4JzIxLjgiTiA1wrAyMScxMi4xIlc!5e0!3m2!1sen!2ses!4v1621234567890!5m2!1sen!2ses"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Boat Excursions - Antonius</p>
+    </footer>
+
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
